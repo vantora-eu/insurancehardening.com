@@ -39,6 +39,8 @@ jobs:
           set -euo pipefail
           test -f index.html || { echo "Ontbreekt: index.html"; exit 1; }
           test -f assets/site.css || { echo "Ontbreekt: assets/site.css"; exit 1; }
+          test -f assets/tailwind.css || { echo "Ontbreekt: assets/tailwind.css"; exit 1; }
+          test -f privacy/index.html || { echo "Ontbreekt: privacy/index.html"; exit 1; }
           test ! -f package.json || { echo "Onverwachte buildstap: package.json gevonden"; exit 1; }
 
       - name: Controleer deploy-configuratie
@@ -63,12 +65,8 @@ jobs:
       - name: Controleer live
         run: |
           set -euo pipefail
-          for path in / /assets/site.css; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$LIVE_BASE_URL$path" || true)
+          for path in / /assets/site.css /privacy/; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$LIVE_BASE_URL$path")
             echo "$path $code"
-            if [ "$code" = "000" ]; then
-              echo "::warning::Live-check overgeslagen: $LIVE_BASE_URL$path is nog niet bereikbaar (DNS nog niet actief). De publicatie zelf is gelukt."
-              continue
-            fi
             test "$code" = "200"
           done
