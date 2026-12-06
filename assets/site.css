@@ -241,8 +241,6 @@ nav {
   font-size: 13px;
 }
 
-.legal-page .legal-unknown { color: var(--accent-text); font-weight: 600; }
-
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 40px 0 48px;
