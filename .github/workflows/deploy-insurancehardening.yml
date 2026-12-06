@@ -63,7 +63,7 @@ jobs:
       - name: Controleer live
         run: |
           set -euo pipefail
-          for path in / /assets/site.css; do
+          for path in / /assets/site.css /privacy/; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "$LIVE_BASE_URL$path")
             echo "$path $code"
             test "$code" = "200"
