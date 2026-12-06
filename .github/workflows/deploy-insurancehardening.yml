@@ -38,6 +38,7 @@ jobs:
         run: |
           set -euo pipefail
           test -f index.html || { echo "Ontbreekt: index.html"; exit 1; }
+          test -f favicon.ico || { echo "Ontbreekt: favicon.ico"; exit 1; }
           test -f assets/site.css || { echo "Ontbreekt: assets/site.css"; exit 1; }
           test -f assets/tailwind.css || { echo "Ontbreekt: assets/tailwind.css"; exit 1; }
           test -f privacy/index.html || { echo "Ontbreekt: privacy/index.html"; exit 1; }
@@ -65,7 +66,7 @@ jobs:
       - name: Controleer live
         run: |
           set -euo pipefail
-          for path in / /assets/site.css /privacy/; do
+          for path in / /assets/site.css /privacy/ /favicon.ico; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "$LIVE_BASE_URL$path")
             echo "$path $code"
             test "$code" = "200"
