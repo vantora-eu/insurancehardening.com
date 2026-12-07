@@ -53,13 +53,19 @@ jobs:
           test -n "$VPS_REPO" || { echo "Ontbreekt: variable IH_VPS_REPO"; exit 1; }
           test -n "$VPS_PUBLISH" || { echo "Ontbreekt: variable IH_VPS_PUBLISH"; exit 1; }
 
+      - name: Tailscale
+        uses: tailscale/github-action@v4
+        with:
+          authkey: ${{ secrets.TAILSCALE_AUTHKEY }}
+          tags: tag:ci
+          ping: 100.88.198.87
       - name: Publiceer commit ${{ github.sha }}
         run: |
           install -m 700 -d ~/.ssh
           printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
           printf '%s\n' "$VPS_KNOWN_HOSTS" > ~/.ssh/known_hosts
-          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes \
+          ssh -p 2222 -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes \
             "$VPS_USER@$VPS_HOST" \
             "set -euo pipefail; git -C '$VPS_REPO' fetch --no-tags origin main; git -C '$VPS_REPO' checkout -q -f FETCH_HEAD; '$VPS_PUBLISH' --repo '$VPS_REPO' --webroot '$VPS_WEBROOT' --meta '$VPS_META' --backup-dir /home/fusajiro/backups '${{ github.sha }}' --apply"
 
