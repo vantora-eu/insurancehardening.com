@@ -1,79 +1,33 @@
 name: Deploy insurancehardening.com
 
+# BEVROREN 2026-12-10 (FSS-396, voorwaarde C2).
+# De automatische push-deploy stond naar de automation-webroot
+# /srv/sites/insurancehardening/live te publiceren. Na de DNS-cutover naar
+# Kairo (201.58.225.40) zou dat stille content-drift geven: de site zou op
+# Kairo staan terwijl een push automation bijwerkt. Daarom is de push-trigger
+# uitgezet en publiceert deze workflow niets meer.
+#
+# Heractiveren mag pas nadat de pipeline naar Kairo is omgezet:
+#   - webroot /srv/sites/insurancehardening/live op Kairo
+#   - SSH-doel Kairo (201.58.225.40) met eigen deploy-sleutel in GitHub-secrets
+#   - publish.sh + git-checkout van deze repo op Kairo
+# Tot die tijd is publiceren van IH een handmatige, bevroren actie.
+
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: deploy-insurancehardening
-  cancel-in-progress: false
-
 jobs:
-  deploy:
-    name: Publiceer main naar de IH-webroot
+  frozen:
+    name: Publicatie bevroren tot Kairo-migratie
     runs-on: ubuntu-latest
-    environment: production
-    timeout-minutes: 15
-    env:
-      # Zelfde automation-VPS als vantora.eu: hergebruik de bestaande VPS-secrets.
-      VPS_HOST: ${{ secrets.VANTORA_VPS_HOST }}
-      VPS_USER: ${{ secrets.VANTORA_VPS_USER }}
-      VPS_SSH_KEY: ${{ secrets.VANTORA_VPS_SSH_KEY }}
-      VPS_KNOWN_HOSTS: ${{ secrets.VANTORA_VPS_KNOWN_HOSTS }}
-      # IH-specifieke paden; variabelen zijn optioneel, defaults staan vast.
-      VPS_REPO: ${{ vars.IH_VPS_REPO || '/home/fusajiro/docker/insurancehardening/repo' }}
-      VPS_PUBLISH: ${{ vars.IH_VPS_PUBLISH || '/home/fusajiro/docker/insurancehardening/publish.sh' }}
-      VPS_WEBROOT: ${{ vars.IH_VPS_WEBROOT || '/srv/sites/insurancehardening/live' }}
-      VPS_META: ${{ vars.IH_VPS_META || '/srv/sites/insurancehardening/meta' }}
-      LIVE_BASE_URL: ${{ vars.IH_LIVE_BASE_URL || 'https://insurancehardening.com' }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Controleer statische site
+      - name: Meld blokkade (geen publicatie)
         run: |
-          set -euo pipefail
-          test -f index.html || { echo "Ontbreekt: index.html"; exit 1; }
-          test -f favicon.ico || { echo "Ontbreekt: favicon.ico"; exit 1; }
-          test -f assets/site.css || { echo "Ontbreekt: assets/site.css"; exit 1; }
-          test -f assets/tailwind.css || { echo "Ontbreekt: assets/tailwind.css"; exit 1; }
-          test -f privacy/index.html || { echo "Ontbreekt: privacy/index.html"; exit 1; }
-          test ! -f package.json || { echo "Onverwachte buildstap: package.json gevonden"; exit 1; }
-
-      - name: Controleer deploy-configuratie
-        run: |
-          test -n "$VPS_HOST" || { echo "Ontbreekt: secret VANTORA_VPS_HOST"; exit 1; }
-          test -n "$VPS_USER" || { echo "Ontbreekt: secret VANTORA_VPS_USER"; exit 1; }
-          test -n "$VPS_SSH_KEY" || { echo "Ontbreekt: secret VANTORA_VPS_SSH_KEY"; exit 1; }
-          test -n "$VPS_KNOWN_HOSTS" || { echo "Ontbreekt: secret VANTORA_VPS_KNOWN_HOSTS"; exit 1; }
-          test -n "$VPS_REPO" || { echo "Ontbreekt: variable IH_VPS_REPO"; exit 1; }
-          test -n "$VPS_PUBLISH" || { echo "Ontbreekt: variable IH_VPS_PUBLISH"; exit 1; }
-
-      - name: Tailscale
-        uses: tailscale/github-action@v4
-        with:
-          authkey: ${{ secrets.TAILSCALE_AUTHKEY }}
-          tags: tag:ci
-          ping: 100.88.198.87
-      - name: Publiceer commit ${{ github.sha }}
-        run: |
-          install -m 700 -d ~/.ssh
-          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
-          chmod 600 ~/.ssh/deploy_key
-          printf '%s\n' "$VPS_KNOWN_HOSTS" > ~/.ssh/known_hosts
-          ssh -p 2222 -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes \
-            "$VPS_USER@$VPS_HOST" \
-            "set -euo pipefail; git -C '$VPS_REPO' fetch --no-tags origin main; git -C '$VPS_REPO' checkout -q -f FETCH_HEAD; '$VPS_PUBLISH' --repo '$VPS_REPO' --webroot '$VPS_WEBROOT' --meta '$VPS_META' --backup-dir /home/fusajiro/backups '${{ github.sha }}' --apply"
-
-      - name: Controleer live
-        run: |
-          set -euo pipefail
-          for path in / /assets/site.css /privacy/ /favicon.ico; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$LIVE_BASE_URL$path")
-            echo "$path $code"
-            test "$code" = "200"
-          done
+          echo "Publicatie van insurancehardening.com is BEVROREN (FSS-396 C2)."
+          echo "De vorige pipeline publiceerde naar automation (/srv/sites/insurancehardening/live)."
+          echo "Na de DNS-cutover naar Kairo zou dat stille content-drift geven."
+          echo "Zet de deploy eerst om naar Kairo voordat IH weer automatisch publiceert."
+          exit 0
