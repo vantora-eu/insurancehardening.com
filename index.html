@@ -1,160 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Cyber Insurance Readiness Assessment | Insurance Hardening — a Vantora unit</title>
-<meta name="description" content="Fixed-price cyber insurance readiness assessment for US SMBs from Insurance Hardening, a Vantora unit. A review of Microsoft 365 and core security controls against insurer requirements, with a prioritized, evidence-backed report." />
-<link rel="canonical" href="https://insurancehardening.com/" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="stylesheet" href="assets/fonts.css" />
-<link rel="stylesheet" href="assets/styles.css" />
-<script src="https://analytics.vantora.eu/script.js" defer data-website-id="55906304-a53c-4440-92d3-a85462547e56"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Cyber Insurance Readiness Assessment | Insurance Hardening — a Vantora unit</title>
+  <meta name="description" content="Fixed-price cyber insurance readiness assessment for US SMBs from Insurance Hardening, a Vantora unit. A review of Microsoft 365 and core security controls against insurer requirements, with a prioritized, evidence-backed report." />
+  <link rel="canonical" href="https://insurancehardening.com/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="assets/tailwind.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="https://analytics.vantora.eu/script.js" data-website-id="55906304-a53c-4440-92d3-a85462547e56"></script>
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <nav class="nav shell" aria-label="Main">
-    <a class="brand" href="#top" aria-label="Insurance Hardening, back to top">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
-          <rect width="32" height="32" rx="7" fill="currentColor" />
-          <path d="M16 7l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9v-6l7-3z" fill="none" stroke="#F4F1EA" stroke-width="1.6" />
-          <path d="M12.5 16.2l2.4 2.4 4.6-5" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-      </span>
-      <span class="brand-text">
+<body class="vantora-home">
+  <nav class="fixed top-0 left-0 w-full z-50">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="/" class="brand flex items-center" aria-label="Insurance Hardening home">
         <span class="brand-name">Insurance Hardening</span>
-        <span class="brand-unit">a Vantora unit</span>
-      </span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="#covers">What we check</a></li>
-      <li><a href="#process">Process</a></li>
-      <li><a href="#pricing">Pricing</a></li>
-      <li><a href="#fit">Fit</a></li>
-    </ul>
-    <a class="btn btn-ink btn-sm" href="#contact">Get the assessment</a>
+        <span class="brand-endorsement">a Vantora unit</span>
+      </a>
+      <div class="nav-actions">
+        <a href="#contact" class="gradient-button px-4 py-3 rounded-2xl text-white text-sm font-medium">Get the assessment</a>
+      </div>
+    </div>
   </nav>
-</header>
 
-<main id="main">
-  <section class="hero" id="top">
-    <div class="shell hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">Cyber insurance readiness · United States</p>
-        <h1>Insurance-ready security, <em>documented.</em></h1>
-        <p class="lead">A fixed-price assessment of your Microsoft 365 and core security controls against the requirements insurers actually check — delivered as a prioritized, evidence-backed report.</p>
-        <div class="hero-meta">
-          <div class="price"><span class="price-amount">$2,500</span><span class="price-note">one-time assessment</span></div>
-          <ul class="meta-list">
-            <li>Remote delivery</li>
-            <li>10–200 employees</li>
-            <li>Report + 30-min review call</li>
-          </ul>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-ink" href="#contact">Start the assessment</a>
-          <a class="btn btn-ghost" href="#covers">See what we check<span aria-hidden="true"> ↓</span></a>
-        </div>
-        <p class="hero-footnote">Fixed price. Clear scope. No surprises.</p>
-      </div>
-
-      <figure class="dossier" aria-label="Illustration of a readiness review: five of six controls in place">
-        <div class="dossier-head">
-          <div>
-            <p class="mono dossier-kicker">Control review · M365</p>
-            <p class="dossier-title">Readiness dossier</p>
-          </div>
-          <div class="score" role="img" aria-label="Illustration: 5 of 6 controls in place">
-            <svg viewBox="0 0 120 120" width="120" height="120" role="presentation">
-              <circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="6" />
-              <circle class="score-ring" cx="60" cy="60" r="50" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-dasharray="261.8 314.2" transform="rotate(-90 60 60)" />
-            </svg>
-            <span class="score-label"><strong>5</strong><span>/ 6 in place</span></span>
+  <main>
+    <section class="hero-gradient flex items-center">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 w-full">
+        <div class="apple-hero relative z-10 mx-auto text-center md:text-left">
+          <div class="agency-eyebrow mb-6 justify-center md:justify-start">Cyber insurance readiness — a Vantora unit</div>
+          <h1 class="agency-hero-title hero-title text-5xl md:text-6xl leading-tight font-light">Get Cyber Insurance Ready — Fixed Price</h1>
+          <p class="hero-lead mt-8 mx-auto md:mx-0">We assess your Microsoft 365 and security setup against what insurers actually require and give you a clear, prioritized fix list.</p>
+          <p class="mt-6 text-zinc-300"><strong>Fixed price. Clear scope. No surprises.</strong></p>
+          <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <a href="#contact" class="gradient-button px-8 py-4 rounded-2xl text-white text-center font-medium">Get a quote</a>
+            <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment" class="glass px-8 py-4 rounded-2xl text-center">Email us</a>
           </div>
         </div>
-        <ul class="check-rows">
-          <li class="row ok"><span class="row-name">Multi-factor authentication</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>In place</span></li>
-          <li class="row ok"><span class="row-name">Conditional Access</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>In place</span></li>
-          <li class="row ok"><span class="row-name">Email authentication</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>SPF · DKIM · DMARC</span></li>
-          <li class="row ok"><span class="row-name">Backup &amp; recovery</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>Restore tested</span></li>
-          <li class="row ok"><span class="row-name">Evidence file</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>In place</span></li>
-          <li class="row warn"><span class="row-name">Endpoint detection</span><span class="row-state"><span class="row-mark" aria-hidden="true">!</span>Partial</span></li>
-        </ul>
-        <figcaption class="dossier-foot">
-          <span class="mono">Illustrative example</span>
-          <span>Not a real client review.</span>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="strip" aria-label="Controls insurers ask about">
-    <div class="shell">
-      <p class="strip-line">Insurers ask about MFA, admin access, email security, endpoint protection, backups and incident response.</p>
-    </div>
-  </section>
-
-  <section class="section statement">
-    <div class="shell statement-grid">
-      <h2>Insurers don’t buy intentions.<br /><span class="muted">They buy evidence.</span></h2>
-      <div class="statement-body">
-        <p>Most small businesses already own the tools. What’s often missing is proof that the controls are switched on, applied to the right accounts, and written down in a way an underwriter can follow.</p>
-        <p>We review your Microsoft 365 tenant and core security controls the way an insurer will, then tell you exactly what to fix — and what to show.</p>
-        <p class="statement-note"><span class="mono">Scope:</span> No penetration test, no tool resale, no implementation required.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="covers">
-    <div class="shell">
-      <div class="section-head">
-        <p class="eyebrow">What the assessment covers</p>
-        <h2>Six areas, one clear report.</h2>
-        <p class="section-intro">Each area is checked against current cyber insurance expectations for small and mid-sized businesses, not a generic security checklist.</p>
+    <section class="section-border follow-up-band">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="agency-trust-strip">
+          <div class="agency-trust-item"><strong>Gap analysis</strong><span>Against current cyber insurance requirements (MFA, EDR, backups, email security, incident response).</span></div>
+          <div class="agency-trust-item"><strong>Microsoft 365 review</strong><span>Conditional Access, MFA, admin accounts, email authentication.</span></div>
+          <div class="agency-trust-item"><strong>Clear report</strong><span>Prioritized actions. Fixed price. Delivered remotely.</span></div>
+        </div>
       </div>
-      <ol class="cover-grid">
-        <li class="cover">
-          <span class="cover-num mono">01</span>
-          <h3>Identity &amp; access</h3>
-          <p>MFA coverage, Conditional Access, privileged and break-glass accounts, stale users and guests.</p>
-        </li>
-        <li class="cover">
-          <span class="cover-num mono">02</span>
-          <h3>Email security</h3>
-          <p>SPF, DKIM and DMARC, plus the filtering and impersonation controls that show up in questionnaires.</p>
-        </li>
-        <li class="cover">
-          <span class="cover-num mono">03</span>
-          <h3>Endpoint protection</h3>
-          <p>EDR coverage across devices, update posture, and whether the tooling you pay for is actually reporting.</p>
-        </li>
-        <li class="cover">
-          <span class="cover-num mono">04</span>
-          <h3>Backup &amp; recovery</h3>
-          <p>What is backed up, how often, where the copies live, and whether a restore has been proven.</p>
-        </li>
-        <li class="cover">
-          <span class="cover-num mono">05</span>
-          <h3>Incident response</h3>
-          <p>A short, workable plan: who calls whom, what gets contained first, and what gets documented.</p>
-        </li>
-        <li class="cover">
-          <span class="cover-num mono">06</span>
-          <h3>Evidence &amp; documentation</h3>
-          <p>The screenshots, settings and statements an underwriter can accept — assembled before renewal.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
+    </section>
 
-  <section class="section deliver" id="deliver">
-    <div class="shell deliver-grid">
-      <div class="deliver-copy">
-        <p class="eyebrow">What you receive</p>
-        <h2>A report you can act on — and hand over.</h2>
+    <section class="section-border py-24" id="covers">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="section-kicker mb-4">What the assessment covers</div>
+        <h2 class="text-4xl font-light">Six areas, one clear report.</h2>
+        <p class="section-lead">Each area is checked against current cyber insurance expectations for small and mid-sized businesses, not a generic security checklist.</p>
+        <div class="covers-layout">
+          <ol class="cover-grid">
+            <li class="cover">
+              <span class="cover-num mono">01</span>
+              <h3>Identity &amp; access</h3>
+              <p>MFA coverage, Conditional Access, privileged and break-glass accounts, stale users and guests.</p>
+            </li>
+            <li class="cover">
+              <span class="cover-num mono">02</span>
+              <h3>Email security</h3>
+              <p>SPF, DKIM and DMARC, plus the filtering and impersonation controls that show up in questionnaires.</p>
+            </li>
+            <li class="cover">
+              <span class="cover-num mono">03</span>
+              <h3>Endpoint protection</h3>
+              <p>EDR coverage across devices, update posture, and whether the tooling you pay for is actually reporting.</p>
+            </li>
+            <li class="cover">
+              <span class="cover-num mono">04</span>
+              <h3>Backup &amp; recovery</h3>
+              <p>What is backed up, how often, where the copies live, and whether a restore has been proven.</p>
+            </li>
+            <li class="cover">
+              <span class="cover-num mono">05</span>
+              <h3>Incident response</h3>
+              <p>A short, workable plan: who calls whom, what gets contained first, and what gets documented.</p>
+            </li>
+            <li class="cover">
+              <span class="cover-num mono">06</span>
+              <h3>Evidence &amp; documentation</h3>
+              <p>The screenshots, settings and statements an underwriter can accept — assembled before renewal.</p>
+            </li>
+          </ol>
+
+          <figure class="dossier" aria-label="Illustration of a readiness review: five of six controls in place">
+            <div class="dossier-head">
+              <div>
+                <p class="mono dossier-kicker">Control review · M365</p>
+                <p class="dossier-title">Readiness dossier</p>
+              </div>
+              <div class="score" role="img" aria-label="Illustration: 5 of 6 controls in place">
+                <svg viewBox="0 0 120 120" width="120" height="120" role="presentation">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="6" />
+                  <circle class="score-ring" cx="60" cy="60" r="50" fill="none" stroke="#7C3AED" stroke-width="6" stroke-linecap="round" stroke-dasharray="261.8 314.2" transform="rotate(-90 60 60)" />
+                </svg>
+                <span class="score-label"><strong>5</strong><span>/ 6 in place</span></span>
+              </div>
+            </div>
+            <ul class="check-rows">
+              <li class="row ok"><span class="row-name">Multi-factor authentication</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>In place</span></li>
+              <li class="row ok"><span class="row-name">Conditional Access</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>In place</span></li>
+              <li class="row ok"><span class="row-name">Email authentication</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>SPF · DKIM · DMARC</span></li>
+              <li class="row ok"><span class="row-name">Backup &amp; recovery</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>Restore tested</span></li>
+              <li class="row ok"><span class="row-name">Evidence file</span><span class="row-state"><span class="row-mark" aria-hidden="true">✓</span>In place</span></li>
+              <li class="row warn"><span class="row-name">Endpoint detection</span><span class="row-state"><span class="row-mark" aria-hidden="true">!</span>Partial</span></li>
+            </ul>
+            <figcaption class="dossier-foot">
+              <span class="mono">Illustrative example</span>
+              <span>Not a real client review.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-border py-24" id="deliver">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="section-kicker mb-4">What you receive</div>
+        <h2 class="text-4xl font-light">A report you can act on — and hand over.</h2>
         <ul class="deliver-list">
           <li>
             <h3>Gap analysis</h3>
@@ -171,199 +141,154 @@
         </ul>
         <p class="deliver-optional"><span class="mono">Optional:</span> The Evidence Pack documents each control for your insurer, and implementation support for the critical items is available after the assessment — both scoped separately.</p>
       </div>
-      <figure class="report" aria-label="Illustration of the written assessment report">
-        <div class="report-page">
-          <div class="report-head">
-            <span class="mono">Readiness assessment</span>
-            <span class="mono">01 / 12</span>
+    </section>
+
+    <section class="section-border py-24" id="process">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="section-kicker mb-4">How it works</div>
+        <h2 class="text-4xl font-light">From intake to evidence in four steps.</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num mono">01</span>
+            <h3>Short intake</h3>
+            <p class="step-time mono">15–20 min</p>
+            <p>A focused conversation about your business, your policy and what the insurer has asked for.</p>
+          </li>
+          <li class="step">
+            <span class="step-num mono">02</span>
+            <h3>Remote assessment</h3>
+            <p class="step-time mono">Read-only review</p>
+            <p>We review your Microsoft 365 tenant and security controls with you, remotely, in a read-only session.</p>
+          </li>
+          <li class="step">
+            <span class="step-num mono">03</span>
+            <h3>Written report</h3>
+            <p class="step-time mono">Prioritized</p>
+            <p>You receive the findings, the gaps that matter, and a fix list you can schedule and budget.</p>
+          </li>
+          <li class="step">
+            <span class="step-num mono">04</span>
+            <h3>Review call</h3>
+            <p class="step-time mono">30 min</p>
+            <p>We walk through the report together. Optional implementation support follows if you want it.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section-border py-24" id="fit">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="section-kicker mb-4">Fit</div>
+        <h2 class="text-4xl font-light">Worth it for some businesses. Not for others.</h2>
+        <div class="fit-grid">
+          <div class="fit-card yes">
+            <h3>A good fit if you…</h3>
+            <ul>
+              <li>Have 10–200 employees and run on Microsoft 365.</li>
+              <li>Are applying for or renewing cyber insurance.</li>
+              <li>Need documented controls, not another tool.</li>
+              <li>Want a fixed price before any work starts.</li>
+            </ul>
           </div>
-          <p class="report-title">Findings &amp; priorities</p>
-          <ul class="report-rows">
-            <li><span class="dot ok" aria-hidden="true"></span>MFA enforced on all users</li>
-            <li><span class="dot warn" aria-hidden="true"></span>Two admin accounts without MFA</li>
-            <li><span class="dot ok" aria-hidden="true"></span>DMARC at enforcement</li>
-            <li><span class="dot warn" aria-hidden="true"></span>Restore test not documented</li>
-          </ul>
-          <div class="report-callout">
-            <span class="mono">Priority 1</span>
-            <p>Close the admin MFA gap, then re-export the sign-in report for your evidence file.</p>
+          <div class="fit-card no">
+            <h3>Probably not a fit if you…</h3>
+            <ul>
+              <li>Don’t use Microsoft 365 as your core platform.</li>
+              <li>Already have an internal security team owning this.</li>
+              <li>Need an insurance broker, carrier or legal opinion.</li>
+              <li>Are looking for a penetration test or compliance certification.</li>
+            </ul>
           </div>
         </div>
-        <figcaption class="mono report-caption">Illustrative report — not a sample deliverable</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section" id="process">
-    <div class="shell">
-      <div class="section-head">
-        <p class="eyebrow">How it works</p>
-        <h2>From intake to evidence in four steps.</h2>
+        <p class="fit-note">Insurance Hardening helps companies implement and document the controls insurers ask about. We are not an insurance broker or carrier and do not sell insurance.</p>
       </div>
-      <ol class="steps">
-        <li class="step">
-          <span class="step-num mono">01</span>
-          <h3>Short intake</h3>
-          <p class="step-time mono">15–20 min</p>
-          <p>A focused conversation about your business, your policy and what the insurer has asked for.</p>
-        </li>
-        <li class="step">
-          <span class="step-num mono">02</span>
-          <h3>Remote assessment</h3>
-          <p class="step-time mono">Read-only review</p>
-          <p>We review your Microsoft 365 tenant and security controls with you, remotely, in a read-only session.</p>
-        </li>
-        <li class="step">
-          <span class="step-num mono">03</span>
-          <h3>Written report</h3>
-          <p class="step-time mono">Prioritized</p>
-          <p>You receive the findings, the gaps that matter, and a fix list you can schedule and budget.</p>
-        </li>
-        <li class="step">
-          <span class="step-num mono">04</span>
-          <h3>Review call</h3>
-          <p class="step-time mono">30 min</p>
-          <p>We walk through the report together. Optional implementation support follows if you want it.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
+    </section>
 
-  <section class="section fit" id="fit">
-    <div class="shell">
-      <div class="section-head">
-        <p class="eyebrow">Fit</p>
-        <h2>Worth it for some businesses. Not for others.</h2>
+    <section class="section-border py-24" id="pricing">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="section-kicker mb-4">Pricing</div>
+        <h2 class="text-4xl font-light">Fixed prices. Clear scope.</h2>
+        <div class="mt-10 grid md:grid-cols-2 gap-12">
+          <div>
+            <h3 class="text-2xl font-light">Cyber Readiness Assessment</h3>
+            <p class="mt-2 text-3xl font-light">$2,500</p>
+            <p class="mt-3 text-zinc-400">Questionnaire mapping, gap analysis against current insurer requirements (MFA, EDR, backups, email security, incident response), a prioritized action list and a 30-minute review call. Delivered in 2 weeks.</p>
+          </div>
+          <div>
+            <h3 class="text-2xl font-light">Evidence Pack <span class="price-tag">Optional add-on</span></h3>
+            <p class="mt-2 text-3xl font-light">$1,500</p>
+            <p class="mt-3 text-zinc-400">Documentation for each control (MFA, EDR, backup, incident response, DMARC) plus a signed statement you can share with your insurer or broker. Delivered in 1 week.</p>
+          </div>
+        </div>
+        <p class="mt-10 text-zinc-400">Optional ongoing support is available after the assessment; scope and pricing on request.</p>
       </div>
-      <div class="fit-grid">
-        <div class="fit-card yes">
-          <h3>A good fit if you…</h3>
-          <ul>
-            <li>Have 10–200 employees and run on Microsoft 365.</li>
-            <li>Are applying for or renewing cyber insurance.</li>
-            <li>Need documented controls, not another tool.</li>
-            <li>Want a fixed price before any work starts.</li>
-          </ul>
-        </div>
-        <div class="fit-card no">
-          <h3>Probably not a fit if you…</h3>
-          <ul>
-            <li>Don’t use Microsoft 365 as your core platform.</li>
-            <li>Already have an internal security team owning this.</li>
-            <li>Need an insurance broker, carrier or legal opinion.</li>
-            <li>Are looking for a penetration test or compliance certification.</li>
-          </ul>
-        </div>
-      </div>
-      <p class="fit-note">Insurance Hardening helps companies implement and document the controls insurers ask about. We are not an insurance broker or carrier and do not sell insurance.</p>
-    </div>
-  </section>
+    </section>
 
-  <section class="section pricing" id="pricing">
-    <div class="shell pricing-grid">
-      <div>
-        <div class="price-card">
-          <p class="mono price-card-kicker">Cyber insurance readiness assessment</p>
-          <p class="price-card-amount">$2,500<span>one-time</span></p>
-          <ul class="price-includes">
-            <li>Full assessment of Microsoft 365 and core controls</li>
-            <li>Written report with prioritized findings</li>
-            <li>30-minute review call</li>
-            <li>Evidence checklist for your insurer</li>
-          </ul>
-          <p class="price-fine">Remote delivery. Fixed price, agreed before the assessment begins. Implementation support is optional and scoped separately.</p>
-        </div>
+    <section class="section-border py-24" id="contact">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="contact-grid">
+          <div>
+            <div class="section-kicker mb-4">Start here</div>
+            <h2 class="text-3xl md:text-4xl font-light">Ready to see where you stand?</h2>
+            <p class="mt-4 text-zinc-400">A short message is enough. We’ll confirm scope, timing and next steps by email.</p>
+            <p class="contact-alt">Prefer email? <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment">hello@insurancehardening.com</a></p>
+          </div>
 
-        <div class="price-card addon-card">
-          <p class="mono price-card-kicker">Evidence Pack — optional add-on</p>
-          <p class="price-card-amount">$1,500<span>one-time</span></p>
-          <ul class="price-includes">
-            <li>Documentation for each control: MFA, EDR, backup, incident response, DMARC</li>
-            <li>A signed statement you can share with your insurer or broker</li>
-          </ul>
-          <p class="price-fine">Delivered in one week after the assessment.</p>
-        </div>
-      </div>
-
-      <div class="contact-card" id="contact">
-        <p class="eyebrow">Start here</p>
-        <h2>Tell us where you stand.</h2>
-        <p class="contact-intro">A short message is enough. We’ll confirm scope, timing and next steps by email.</p>
-        <form class="form" id="assessment-form" novalidate>
-          <div class="field-row">
-            <div class="field">
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" required />
+          <form class="form" id="assessment-form" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="company">Company</label>
+                <input id="company" name="company" type="text" autocomplete="organization" required />
+              </div>
             </div>
-            <div class="field">
-              <label for="company">Company</label>
-              <input id="company" name="company" type="text" autocomplete="organization" required />
+            <div class="field-row">
+              <div class="field">
+                <label for="email">Work email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="size">Employees</label>
+                <select id="size" name="size" required>
+                  <option value="" selected disabled>Select</option>
+                  <option>10–24</option>
+                  <option>25–49</option>
+                  <option>50–99</option>
+                  <option>100–200</option>
+                  <option>More than 200</option>
+                </select>
+              </div>
             </div>
-          </div>
-          <div class="field-row">
+            <fieldset class="field radio-field">
+              <legend>Do you use Microsoft 365?</legend>
+              <label class="radio"><input type="radio" name="m365" value="Yes" required /> <span>Yes</span></label>
+              <label class="radio"><input type="radio" name="m365" value="No" required /> <span>No</span></label>
+              <label class="radio"><input type="radio" name="m365" value="Not sure" required /> <span>Not sure</span></label>
+            </fieldset>
             <div class="field">
-              <label for="email">Work email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required />
+              <label for="message">What is the insurer asking for? <span class="label-optional">(optional)</span></label>
+              <textarea id="message" name="message" rows="3" placeholder="Renewal date, questionnaire, specific gaps…"></textarea>
             </div>
-            <div class="field">
-              <label for="size">Employees</label>
-              <select id="size" name="size" required>
-                <option value="" selected disabled>Select</option>
-                <option>10–24</option>
-                <option>25–49</option>
-                <option>50–99</option>
-                <option>100–200</option>
-                <option>More than 200</option>
-              </select>
-            </div>
-          </div>
-          <fieldset class="field radio-field">
-            <legend>Do you use Microsoft 365?</legend>
-            <label class="radio"><input type="radio" name="m365" value="Yes" required /> <span>Yes</span></label>
-            <label class="radio"><input type="radio" name="m365" value="No" required /> <span>No</span></label>
-            <label class="radio"><input type="radio" name="m365" value="Not sure" required /> <span>Not sure</span></label>
-          </fieldset>
-          <div class="field">
-            <label for="message">What is the insurer asking for? <span class="label-optional">(optional)</span></label>
-            <textarea id="message" name="message" rows="3" placeholder="Renewal date, questionnaire, specific gaps…"></textarea>
-          </div>
-          <button class="btn btn-ink btn-block" type="submit">Request the assessment</button>
-          <p class="form-note">This form opens your email app with the details filled in. Nothing is sent until you press send.</p>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-        <p class="contact-alt">Prefer email? <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment">hello@insurancehardening.com</a></p>
+            <button class="gradient-button btn-block" type="submit">Request the assessment</button>
+            <p class="form-note">This form opens your email app with the details filled in. Nothing is sent until you press send.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
-    </div>
-  </section>
-</main>
+    </section>
+  </main>
 
-<footer class="site-footer">
-  <div class="shell footer-grid">
-    <div class="footer-brand">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
-          <rect width="32" height="32" rx="7" fill="currentColor" />
-          <path d="M16 7l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9v-6l7-3z" fill="none" stroke="#F4F1EA" stroke-width="1.6" />
-          <path d="M12.5 16.2l2.4 2.4 4.6-5" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-      </span>
-      <div>
-        <p class="brand-name">Insurance Hardening</p>
-        <p class="footer-unit">a Vantora unit · Fixed-price cyber insurance readiness for US SMBs</p>
-      </div>
+  <footer class="site-footer">
+    <div class="site-footer-inner max-w-6xl mx-auto px-6">
+      <p><strong>Insurance Hardening</strong> — a Vantora unit · Fixed-price cyber insurance readiness for SMBs</p>
+      <p class="site-footer-disclaimer">Insurance Hardening helps companies implement and document the controls insurers ask about. We are not an insurance broker or carrier and do not sell insurance.</p>
+      <p class="site-footer-links"><a href="/privacy/">Privacy</a> · <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment">Contact</a></p>
     </div>
-    <nav class="footer-links" aria-label="Footer">
-      <a href="#covers">What we check</a>
-      <a href="#pricing">Pricing</a>
-      <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment">hello@insurancehardening.com</a>
-      <a href="/privacy/">Privacy</a>
-    </nav>
-  </div>
-  <div class="shell footer-note">
-    <p class="positioning-note">Insurance Hardening helps companies implement and document the controls insurers ask about. We are not an insurance broker or carrier and do not sell insurance.</p>
-  </div>
-</footer>
+  </footer>
 
-<script src="assets/script.js" defer></script>
+  <script src="assets/script.js" defer></script>
 </body>
 </html>
