@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Security &amp; Data Handling | Insurance Hardening</title>
+  <meta name="description" content="How insurancehardening.com handles security and data: TLS, a static site with no accounts or payment data, cookieless analytics, restricted access and clear retention. Report a vulnerability to hello@insurancehardening.com." />
+  <link rel="canonical" href="https://insurancehardening.com/security/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="stylesheet" href="../assets/tailwind.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="https://analytics.vantora.eu/script.js" data-website-id="55906304-a53c-4440-92d3-a85462547e56"></script>
+</head>
+<body class="vantora-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="fixed top-0 left-0 w-full z-50">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="/" class="brand flex items-center" aria-label="Insurance Hardening home">
+        <span class="brand-name">Insurance Hardening</span>
+        <span class="brand-endorsement">a Vantora unit</span>
+      </a>
+      <div class="nav-links">
+        <a href="/readiness/">Readiness</a>
+        <a href="/hardening/">Hardening</a>
+        <a href="/evidence/">Evidence Pack</a>
+        <a href="/continuous/">Continuous</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/how-it-works/">How it works</a>
+      </div>
+      <div class="nav-actions">
+        <a href="/contact/" class="gradient-button px-4 py-3 rounded-2xl text-white text-sm font-medium">Get the assessment</a>
+      </div>
+      <details class="nav-menu">
+        <summary aria-label="Open menu">Menu</summary>
+        <div class="nav-menu-panel">
+          <a href="/readiness/">Readiness</a>
+          <a href="/hardening/">Hardening</a>
+          <a href="/evidence/">Evidence Pack</a>
+          <a href="/continuous/">Continuous</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/brokers/">For brokers</a>
+          <a href="/msps/">For MSPs</a>
+          <a href="/security/" aria-current="page">Security</a>
+          <a href="/contact/">Contact</a>
+          <a href="/contact/">Get the assessment</a>
+        </div>
+      </details>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="agency-eyebrow">Security and data handling</div>
+        <h1>How we handle security and data</h1>
+        <p class="hero-lead">We ask clients to take security seriously, so it would be odd not to explain our own. This page summarises how the website and our working practices handle data.</p>
+        <div class="page-hero-actions">
+          <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment" class="gradient-button px-8 py-4 rounded-2xl text-white text-center font-medium">Get the assessment</a>
+          <a href="/pricing/" class="glass px-8 py-4 rounded-2xl text-center">See pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="two-col">
+          <div>
+            <div class="section-kicker mb-4">The website</div>
+            <h2>Static, minimal, no accounts</h2>
+            <ul class="checklist">
+              <li>Served over TLS, with HSTS enabled</li>
+              <li>Static pages — no user accounts, no login, no database</li>
+              <li>No payment data processed on this site</li>
+              <li>No contact form; messages go by email</li>
+              <li>Cookieless analytics (Umami, hosted at analytics.vantora.eu)</li>
+            </ul>
+            <p>Server logs are processed by our hosting provider to deliver the site, keep it secure, prevent abuse and troubleshoot. They are retained for up to 30 days unless a security incident requires longer storage.</p>
+          </div>
+          <div>
+            <div class="section-kicker mb-4">Third parties</div>
+            <h2>What the page loads</h2>
+            <p>Fonts are loaded from Google Fonts, which means your browser sends your IP address and user agent to Google LLC. No cookies are set by that request.</p>
+            <p>Analytics are cookieless and record aggregate page views only.</p>
+            <p>Email is handled through Google Workspace. Our hosting provider processes server logs under a data processing agreement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="section-kicker mb-4">During an engagement</div>
+        <h2>Working with client data</h2>
+        <div class="card-grid">
+          <div class="card">
+            <h3>Least access</h3>
+            <p>Access is agreed in writing before work starts and limited to what the assessment or implementation requires.</p>
+          </div>
+          <div class="card">
+            <h3>Need to know</h3>
+            <p>Client material is available only to the people doing the work, not shared across the organisation for convenience.</p>
+          </div>
+          <div class="card">
+            <h3>No oversharing</h3>
+            <p>Evidence packs document controls without exposing credentials or unnecessary personal data.</p>
+          </div>
+        </div>
+        <p class="page-footnote">We do not claim certifications we do not hold. If you need a specific attestation for procurement, ask before the engagement and we will tell you what exists.</p>
+      </div>
+    </section>
+    <section class="band">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="two-col">
+          <div>
+            <div class="section-kicker mb-4">Responsible disclosure</div>
+            <h2>Found something?</h2>
+            <p>If you believe you have found a security issue in this website or in our handling of data, email <a href="mailto:hello@insurancehardening.com?subject=Security">hello@insurancehardening.com</a> with the subject “Security”.</p>
+            <p>Include enough detail to reproduce the issue. Please do not access, modify or exfiltrate data that is not yours, and give us a reasonable opportunity to fix the issue before public disclosure.</p>
+          </div>
+          <div>
+            <div class="section-kicker mb-4">More detail</div>
+            <h2>Privacy and terms</h2>
+            <p>The <a href="/privacy/">privacy policy</a> sets out what personal data we process, why, and how long we keep it. The <a href="/terms/">terms</a> describe website use and how engagements are agreed.</p>
+            <p>Questions about either can go to the same address.</p>
+          </div>
+        </div>
+        <p class="backlinks">Related: <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/contact/">Contact</a></p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+        <h2>Ready to see where you stand?</h2>
+        <p>Send a short message with your company size, your Microsoft 365 setup and any insurer or broker requirement or deadline. We’ll confirm scope, price and next steps.</p>
+        <div class="cta-actions">
+          <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment" class="gradient-button px-8 py-4 rounded-2xl text-white text-center font-medium">Email us</a>
+          <a href="/contact/" class="glass px-8 py-4 rounded-2xl text-center">Contact details</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner max-w-6xl mx-auto px-6">
+      <div class="footer-grid">
+        <p><strong>Insurance Hardening</strong> — a Vantora unit · Fixed-price cyber insurance readiness for SMBs</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/readiness/">Readiness assessment</a>
+          <a href="/hardening/">Hardening</a>
+          <a href="/evidence/">Evidence Pack</a>
+          <a href="/continuous/">Continuous support</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/brokers/">For brokers &amp; agents</a>
+          <a href="/msps/">For MSPs</a>
+          <a href="/contact/">Contact</a>
+          <a href="/security/">Security</a>
+          <a href="/terms/">Terms</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+      </div>
+      <p class="site-footer-disclaimer">Insurance Hardening helps companies implement and document the controls insurers ask about. We are not an insurance broker or carrier and do not sell insurance.</p>
+      <p class="site-footer-links"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="mailto:hello@insurancehardening.com">hello@insurancehardening.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

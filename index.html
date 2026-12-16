@@ -15,19 +15,43 @@
   <script defer src="https://analytics.vantora.eu/script.js" data-website-id="55906304-a53c-4440-92d3-a85462547e56"></script>
 </head>
 <body class="vantora-home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <nav class="fixed top-0 left-0 w-full z-50">
     <div class="max-w-6xl mx-auto px-6 lg:px-8 py-4 flex items-center justify-between">
       <a href="/" class="brand flex items-center" aria-label="Insurance Hardening home">
         <span class="brand-name">Insurance Hardening</span>
         <span class="brand-endorsement">a Vantora unit</span>
       </a>
-      <div class="nav-actions">
-        <a href="#contact" class="gradient-button px-4 py-3 rounded-2xl text-white text-sm font-medium">Get the assessment</a>
+      <div class="nav-links">
+        <a href="/readiness/">Readiness</a>
+        <a href="/hardening/">Hardening</a>
+        <a href="/evidence/">Evidence Pack</a>
+        <a href="/continuous/">Continuous</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/how-it-works/">How it works</a>
       </div>
+      <div class="nav-actions">
+        <a href="/contact/" class="gradient-button px-4 py-3 rounded-2xl text-white text-sm font-medium">Get the assessment</a>
+      </div>
+      <details class="nav-menu">
+        <summary aria-label="Open menu">Menu</summary>
+        <div class="nav-menu-panel">
+          <a href="/readiness/">Readiness</a>
+          <a href="/hardening/">Hardening</a>
+          <a href="/evidence/">Evidence Pack</a>
+          <a href="/continuous/">Continuous</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/brokers/">For brokers</a>
+          <a href="/msps/">For MSPs</a>
+          <a href="/security/">Security</a>
+          <a href="/contact/">Contact</a>
+        </div>
+      </details>
     </div>
   </nav>
 
-  <main>
+  <main id="main">
     <section class="hero-gradient flex items-center">
       <div class="max-w-7xl mx-auto px-6 lg:px-10 w-full">
         <div class="apple-hero relative z-10 mx-auto text-center md:text-left">
@@ -36,7 +60,7 @@
           <p class="hero-lead mt-8 mx-auto md:mx-0">We assess your Microsoft 365 and security setup against what insurers actually require and give you a clear, prioritized fix list.</p>
           <p class="mt-6 text-zinc-300"><strong>Fixed price. Clear scope. No surprises.</strong></p>
           <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-            <a href="#contact" class="gradient-button px-8 py-4 rounded-2xl text-white text-center font-medium">Get a quote</a>
+            <a href="/contact/" class="gradient-button px-8 py-4 rounded-2xl text-white text-center font-medium">Get a quote</a>
             <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment" class="glass px-8 py-4 rounded-2xl text-center">Email us</a>
           </div>
         </div>
@@ -70,6 +94,7 @@
           </div>
         </div>
         <p class="mt-10 text-zinc-400">Optional ongoing support is available after the assessment; scope and pricing on request.</p>
+        <p class="mt-6"><a href="/pricing/" class="glass px-6 py-3 rounded-2xl inline-flex">See full pricing and what’s included</a></p>
       </div>
     </section>
 
@@ -88,6 +113,7 @@
             <li>Report with clear priorities</li>
             <li>Optional fix package if you want us to implement the critical items</li>
           </ol>
+          <p class="mt-6"><a href="/how-it-works/" class="glass px-6 py-3 rounded-2xl inline-flex">How the assessment works</a></p>
         </div>
       </div>
     </section>
@@ -107,9 +133,25 @@
 
   <footer class="site-footer">
     <div class="site-footer-inner max-w-6xl mx-auto px-6">
-      <p><strong>Insurance Hardening</strong> — a Vantora unit · Fixed-price cyber insurance readiness for SMBs</p>
+      <div class="footer-grid">
+        <p><strong>Insurance Hardening</strong> — a Vantora unit · Fixed-price cyber insurance readiness for SMBs</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/readiness/">Readiness assessment</a>
+          <a href="/hardening/">Hardening</a>
+          <a href="/evidence/">Evidence Pack</a>
+          <a href="/continuous/">Continuous support</a>
+          <a href="/pricing/">Pricing</a>
+          <a href="/how-it-works/">How it works</a>
+          <a href="/brokers/">For brokers &amp; agents</a>
+          <a href="/msps/">For MSPs</a>
+          <a href="/contact/">Contact</a>
+          <a href="/security/">Security</a>
+          <a href="/terms/">Terms</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+      </div>
       <p class="site-footer-disclaimer">Insurance Hardening helps companies implement and document the controls insurers ask about. We are not an insurance broker or carrier and do not sell insurance.</p>
-      <p class="site-footer-links"><a href="/privacy/">Privacy</a> · <a href="mailto:hello@insurancehardening.com?subject=Cyber%20Insurance%20Readiness%20Assessment">Contact</a></p>
+      <p class="site-footer-links"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="mailto:hello@insurancehardening.com">hello@insurancehardening.com</a></p>
     </div>
   </footer>
 </body>
